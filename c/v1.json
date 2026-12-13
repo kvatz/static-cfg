@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "checkedOn": "457.0.0.55.73",
+  "viewer": ["clips_viewer_view_pager", "clips_viewer_container", "clips_video_container"],
+  "pager": ["clips_viewer_view_pager"],
+  "inbox": ["direct_inbox_action_bar", "thread_list_container", "inbox_refreshable_thread_list_recyclerview", "pending_threads_banner", "thread_view_root", "direct_thread_header"],
+  "tab": ["clips_tab"]
+}
